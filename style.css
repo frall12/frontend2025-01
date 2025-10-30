@@ -1,0 +1,75 @@
+* {
+    box-sizing: border-box;
+}
+
+html {
+    font-size: 24px;
+}
+
+img {
+    max-width: 100%;
+}
+
+h1, h2 {
+    text-transform: uppercase;
+    font-size: 1.5rem;
+    letter-spacing: 4px;
+    text-align: center;
+}
+
+p {
+    font-size: 1rem;
+}
+
+.container {
+    max-width: 700px;
+    padding: 0 20px;
+    margin: 0 auto;
+}
+
+.centered {
+    text-align: center;
+}
+
+.highlight {
+    font-size: 1.15rem;
+}
+
+.social-icons {
+    list-style-type: none;
+    padding: 0;
+}
+
+ul.social-icons > li {
+    display: inline;
+    padding-right: 20px;
+}
+
+ul.social-icons > li:last-child {
+    padding-right: 0;
+}
+
+ul.social-icons > li > a > svg {
+    fill: #A7AAE1;
+    transition: fill .5s ease;
+    width: 48px;
+    height: auto;
+}
+
+ul.social-icons > li > a > svg:hover {
+    fill: pink;
+}
+
+ul.social-icons > li > a {
+    text-decoration: none;
+
+}
+
+.copy {
+    color: black;
+    text-decoration: none;
+}
+
+.copy:hover {
+    text-decoration: underline;
+}
